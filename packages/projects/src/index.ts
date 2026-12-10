@@ -43,7 +43,7 @@ export const projects: Project[] = [
     description: 'Classic puzzle game recreated with React',
     icon: '🎮',
     path: '/game-2048',
-    externalUrl: 'https://mono-repo-game2048.pages.dev',
+    externalUrl: 'https://vian-alfalah-portfolio.pages.dev/game-2048/',
     devUrl: 'http://localhost:3002',
     tech: ['Vite', 'React', 'Tailwind', 'TypeScript'],
     status: 'live',
